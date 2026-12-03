@@ -12,11 +12,5 @@
 - **ML:** PyTorch · Stable-Baselines3 · Hugging Face · ONNX · TensorRT · OpenCV
 - **Languages & tools:** Python · C++ · Docker · Linux · Git
 
-### Featured projects
-<!-- Add each project here only after it is public and its README has results -->
-| Project | What it shows |
-|---|---|
-| _coming soon_ | |
-
 ### Reach me
 [LinkedIn](https://www.linkedin.com/in/nikita-shiwach-3064bb180/)
