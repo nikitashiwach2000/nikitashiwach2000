@@ -8,9 +8,9 @@
 - 📍 Noida, India
 
 ### Tech
-**Robotics:** ROS 2 (Humble) · Nav2 · Gazebo · Isaac Sim · SLAM · LiDAR · MoveIt
-**ML:** PyTorch · Stable-Baselines3 · Hugging Face · ONNX · TensorRT · OpenCV
-**Languages & tools:** Python · C++ · Docker · Linux · Git
+- **Robotics:** ROS 2 (Humble) · Nav2 · Gazebo · Isaac Sim · SLAM · LiDAR · MoveIt
+- **ML:** PyTorch · Stable-Baselines3 · Hugging Face · ONNX · TensorRT · OpenCV
+- **Languages & tools:** Python · C++ · Docker · Linux · Git
 
 ### Featured projects
 <!-- Add each project here only after it is public and its README has results -->
